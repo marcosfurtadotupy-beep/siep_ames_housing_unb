@@ -128,7 +128,7 @@ with st.sidebar:
     st.info(
         """
         **Autor:** Marcos Furtado Cordeiro Tubynambá\n
-        **ID:** 231012449\n
+        **ID:** 231013449\n
         **Tarefa:** Bônus de Inovação - Tarefa 2
         """
     )
